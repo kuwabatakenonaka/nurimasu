@@ -253,11 +253,13 @@ Firestoreの`addSnapshotListener`を利用して相手の取得グリッドの�
 
 ### ゲーム画面
 
-<!-- 写真配置予定：自分と相手の取得グリッドが色分けされた地図画面。自宅周辺や現在地が特定されない場所で撮影する。 -->
+<img width="201" height="443" alt="image" src="https://github.com/user-attachments/assets/9a5070d6-5d12-4415-9333-048e1c1ba7cd" />
+
 
 ### ルーム作成・参加画面
 
-<!-- 写真配置予定：ルーム作成画面または参加画面。ルームコードなどの情報は必要に応じて隠す。 -->
+<img width="192" height="401" alt="image" src="https://github.com/user-attachments/assets/21bb2b87-6e0c-4b9f-b086-d1c16ec49059" />
+
 
 ### ゲーム終了画面
 - 
