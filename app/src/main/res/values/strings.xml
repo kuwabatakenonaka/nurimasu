@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Test1</string>
+
+    <string name="mapbox_access_token">
+        YOUR_MAPBOX_PUBLIC_TOKEN
+    </string>
+
+</resources>
